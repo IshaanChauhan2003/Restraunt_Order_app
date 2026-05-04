@@ -1,0 +1,11 @@
+diff --git a/node_modules/metro-config/src/loadConfig.js b/node_modules/metro-config/src/loadConfig.js
+index 1234567..abcdefg 100644
+--- a/node_modules/metro-config/src/loadConfig.js
++++ b/node_modules/metro-config/src/loadConfig.js
+@@ -1,5 +1,6 @@
+ "use strict";
+ 
++var _url = require("url");
+ const cosmiconfig = require("cosmiconfig");
+ const { mergeConfig } = require("./loadConfig");
+ 
